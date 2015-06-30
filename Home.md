@@ -1,1 +1,3 @@
-Welcome to the B10s_Senses wiki!
+[Terminal](../Terminal)  
+[OpenCV](../OpenCV)  
+[SuperCollider](../SuperCollider)  
