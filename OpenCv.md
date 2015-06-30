@@ -2,7 +2,7 @@
 
 En este proyecto estamos utilizando OpenCV para procesar un poco las imágenes que llegan desde la camera, y detectar "blobs", que se convierten en sonido y pulsos de electricidad.
 
-Sigue algunas referencias sobre OpenCV y procesamiento de imágenes:  
+Sigue algunas referencias sobre OpenCV:  
   
 [Procesamiento de Imágenes](http://docs.opencv.org/doc/tutorials/imgproc/table_of_content_imgproc/table_of_content_imgproc.html)  
   
