@@ -4,13 +4,13 @@ En este proyecto estamos utilizando OpenCV para procesar un poco las imágenes q
 
 Sigue algunas referencias sobre OpenCV:  
   
-[Procesamiento de Imágenes](http://docs.opencv.org/doc/tutorials/imgproc/table_of_content_imgproc/table_of_content_imgproc.html)  
+[Procesamiento de Imágenes](http://docs.opencv.org/doc/tutorials/imgproc/table_of_content_imgproc/table_of_content_imgproc.html)(en)  
   
-[Detección de formas y otras características de imágenes 2D](http://docs.opencv.org/doc/tutorials/features2d/table_of_content_features2d/table_of_content_features2d.html)  
+[Detección de formas y otras características de imágenes 2D](http://docs.opencv.org/doc/tutorials/features2d/table_of_content_features2d/table_of_content_features2d.html)(en)  
   
-[Detección de Objetos](http://docs.opencv.org/doc/tutorials/objdetect/table_of_content_objdetect/table_of_content_objdetect.html)
+[Detección de Objetos](http://docs.opencv.org/doc/tutorials/objdetect/table_of_content_objdetect/table_of_content_objdetect.html)(en)
   
-[Ejemplos](http://opencvjaveriana.wikispaces.com/)  
+[Ejemplos](http://opencvjaveriana.wikispaces.com/)(es)  
   
-[Tutoriales](http://acodigo.blogspot.com/p/tutorial-opencv.html)  
+[Tutoriales](http://acodigo.blogspot.com/p/tutorial-opencv.html)(es)  
   
