@@ -1,16 +1,16 @@
-[OpenCV](http://docs.opencv.org/index.html) es una biblioteca libre de visión computacional.
+[OpenCV](http://docs.opencv.org/index.html) es una biblioteca libre de visión computacional. Es usada en muchos proyectos donde es necesario procesar imágenes, detectar movimientos o reconocer objetos.
 
-http://docs.opencv.org/doc/tutorials/imgproc/table_of_content_imgproc/table_of_content_imgproc.html
+En este proyecto estamos utilizando OpenCV para procesar un poco las imágenes que llegan desde la camera, y detectar "blobs", que se convierten en sonido y pulsos de electricidad.
 
-http://docs.opencv.org/doc/tutorials/features2d/table_of_content_features2d/table_of_content_features2d.html
-
-http://docs.opencv.org/doc/tutorials/objdetect/table_of_content_objdetect/table_of_content_objdetect.html
-
-
-http://opencvjaveriana.wikispaces.com/
-
-
-http://acodigo.blogspot.mx/p/tutorial-opencv.html
-
-
-http://www.shervinemami.info/openCV.html
+Sigue algunas referencias sobre OpenCV y procesamiento de imágenes:  
+  
+[Procesamiento de Imágenes](http://docs.opencv.org/doc/tutorials/imgproc/table_of_content_imgproc/table_of_content_imgproc.html)  
+  
+[Detección de formas y otras características de imágenes 2D](http://docs.opencv.org/doc/tutorials/features2d/table_of_content_features2d/table_of_content_features2d.html)  
+  
+[Detección de Objetos](http://docs.opencv.org/doc/tutorials/objdetect/table_of_content_objdetect/table_of_content_objdetect.html)
+  
+[Ejemplos de código](http://opencvjaveriana.wikispaces.com/)  
+  
+[Tutoriales](http://acodigo.blogspot.com/p/tutorial-opencv.html)  
+  
