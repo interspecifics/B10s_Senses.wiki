@@ -10,7 +10,7 @@ Sigue algunas referencias sobre OpenCV:
   
 [Detección de Objetos](http://docs.opencv.org/doc/tutorials/objdetect/table_of_content_objdetect/table_of_content_objdetect.html)
   
-[Ejemplos de código](http://opencvjaveriana.wikispaces.com/)  
+[Ejemplos](http://opencvjaveriana.wikispaces.com/)  
   
 [Tutoriales](http://acodigo.blogspot.com/p/tutorial-opencv.html)  
   
