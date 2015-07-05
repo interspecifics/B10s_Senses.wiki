@@ -1,1 +1,0 @@
-Para saber donde se salvan los archivos .synthdef: SynthDef.synthDefDir .
